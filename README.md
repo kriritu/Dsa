@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0237-delete-node-in-a-linked-list](https://github.com/kriritu/Dsa/tree/master/0237-delete-node-in-a-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/kriritu/Dsa/tree/master/0445-add-two-numbers-ii) |
 | [0460-lfu-cache](https://github.com/kriritu/Dsa/tree/master/0460-lfu-cache) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kriritu/Dsa/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Stack
 |  |
 | ------- |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0445-add-two-numbers-ii](https://github.com/kriritu/Dsa/tree/master/0445-add-two-numbers-ii) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/kriritu/Dsa/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [1266-minimum-time-visiting-all-points](https://github.com/kriritu/Dsa/tree/master/1266-minimum-time-visiting-all-points) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kriritu/Dsa/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kriritu/Dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2119-a-number-after-a-double-reversal](https://github.com/kriritu/Dsa/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/kriritu/Dsa/tree/master/2235-add-two-integers) |
