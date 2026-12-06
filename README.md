@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/kriritu/Dsa/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/kriritu/Dsa/tree/master/0146-lru-cache) |
 | [0148-sort-list](https://github.com/kriritu/Dsa/tree/master/0148-sort-list) |
+| [0237-delete-node-in-a-linked-list](https://github.com/kriritu/Dsa/tree/master/0237-delete-node-in-a-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/kriritu/Dsa/tree/master/0445-add-two-numbers-ii) |
 | [0460-lfu-cache](https://github.com/kriritu/Dsa/tree/master/0460-lfu-cache) |
 ## Stack
