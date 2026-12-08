@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kriritu/Dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/kriritu/Dsa/tree/master/0138-copy-list-with-random-pointer) |
 | [0146-lru-cache](https://github.com/kriritu/Dsa/tree/master/0146-lru-cache) |
+| [0242-valid-anagram](https://github.com/kriritu/Dsa/tree/master/0242-valid-anagram) |
 | [0460-lfu-cache](https://github.com/kriritu/Dsa/tree/master/0460-lfu-cache) |
 | [0560-subarray-sum-equals-k](https://github.com/kriritu/Dsa/tree/master/0560-subarray-sum-equals-k) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kriritu/Dsa/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/kriritu/Dsa/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/kriritu/Dsa/tree/master/0148-sort-list) |
+| [0242-valid-anagram](https://github.com/kriritu/Dsa/tree/master/0242-valid-anagram) |
 | [0406-queue-reconstruction-by-height](https://github.com/kriritu/Dsa/tree/master/0406-queue-reconstruction-by-height) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kriritu/Dsa/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Merge Sort
@@ -205,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kriritu/Dsa/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0242-valid-anagram](https://github.com/kriritu/Dsa/tree/master/0242-valid-anagram) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/kriritu/Dsa/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/kriritu/Dsa/tree/master/0344-reverse-string) |
 | [0402-remove-k-digits](https://github.com/kriritu/Dsa/tree/master/0402-remove-k-digits) |
