@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/kriritu/Dsa/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/kriritu/Dsa/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/kriritu/Dsa/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/kriritu/Dsa/tree/master/0055-jump-game) |
 | [0084-largest-rectangle-in-histogram](https://github.com/kriritu/Dsa/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/kriritu/Dsa/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kriritu/Dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/kriritu/Dsa/tree/master/0042-trapping-rain-water) |
+| [0055-jump-game](https://github.com/kriritu/Dsa/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/kriritu/Dsa/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/kriritu/Dsa/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/kriritu/Dsa/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -219,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/kriritu/Dsa/tree/master/0055-jump-game) |
 | [0402-remove-k-digits](https://github.com/kriritu/Dsa/tree/master/0402-remove-k-digits) |
 | [1642-furthest-building-you-can-reach](https://github.com/kriritu/Dsa/tree/master/1642-furthest-building-you-can-reach) |
 | [2498-frog-jump-ii](https://github.com/kriritu/Dsa/tree/master/2498-frog-jump-ii) |
