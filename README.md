@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2874-maximum-value-of-an-ordered-triplet-ii](https://github.com/kriritu/Dsa/tree/master/2874-maximum-value-of-an-ordered-triplet-ii) |
 | [2942-find-words-containing-character](https://github.com/kriritu/Dsa/tree/master/2942-find-words-containing-character) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/kriritu/Dsa/tree/master/3718-smallest-missing-multiple-of-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/kriritu/Dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kriritu/Dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/kriritu/Dsa/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [2874-maximum-value-of-an-ordered-triplet-ii](https://github.com/kriritu/Dsa/tree/master/2874-maximum-value-of-an-ordered-triplet-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/kriritu/Dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Linked List
 |  |
 | ------- |
