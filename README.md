@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/kriritu/Dsa/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1344-angle-between-hands-of-a-clock](https://github.com/kriritu/Dsa/tree/master/1344-angle-between-hands-of-a-clock) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kriritu/Dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1551-minimum-operations-to-make-array-equal](https://github.com/kriritu/Dsa/tree/master/1551-minimum-operations-to-make-array-equal) |
 | [2119-a-number-after-a-double-reversal](https://github.com/kriritu/Dsa/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/kriritu/Dsa/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/kriritu/Dsa/tree/master/2413-smallest-even-multiple) |
