@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1535-find-the-winner-of-an-array-game](https://github.com/kriritu/Dsa/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1642-furthest-building-you-can-reach](https://github.com/kriritu/Dsa/tree/master/1642-furthest-building-you-can-reach) |
 | [1920-build-array-from-permutation](https://github.com/kriritu/Dsa/tree/master/1920-build-array-from-permutation) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kriritu/Dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kriritu/Dsa/tree/master/2104-sum-of-subarray-ranges) |
 | [2498-frog-jump-ii](https://github.com/kriritu/Dsa/tree/master/2498-frog-jump-ii) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/kriritu/Dsa/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/kriritu/Dsa/tree/master/0560-subarray-sum-equals-k) |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/kriritu/Dsa/tree/master/0863-all-nodes-distance-k-in-binary-tree) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kriritu/Dsa/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kriritu/Dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/kriritu/Dsa/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Prefix Sum
 |  |
@@ -222,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/kriritu/Dsa/tree/master/0344-reverse-string) |
 | [0402-remove-k-digits](https://github.com/kriritu/Dsa/tree/master/0402-remove-k-digits) |
 | [1108-defanging-an-ip-address](https://github.com/kriritu/Dsa/tree/master/1108-defanging-an-ip-address) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kriritu/Dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2942-find-words-containing-character](https://github.com/kriritu/Dsa/tree/master/2942-find-words-containing-character) |
 | [3110-score-of-a-string](https://github.com/kriritu/Dsa/tree/master/3110-score-of-a-string) |
 ## Greedy
@@ -441,4 +444,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/kriritu/Dsa/tree/master/0292-nim-game) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/kriritu/Dsa/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
